@@ -38,9 +38,9 @@ const HomePage = () => {
       if (isHoveredRef.current) {
         let diff = targetAngleRef.current - currentAngleRef.current;
         diff = ((diff + 180) % 360 + 360) % 360 - 180;
-        currentAngleRef.current += diff * 0.05; 
+        currentAngleRef.current += diff * 0.05;
       } else {
-        currentAngleRef.current += 0.3; 
+        currentAngleRef.current += 0.3;
       }
 
       cardsRef.current.forEach((card, index) => {
@@ -264,8 +264,7 @@ const HomePage = () => {
             </motion.h1>
 
             <motion.p className="hero__subtitle" variants={fadeUp}>
-              Affordable, confidential mental health support from psychology students and graduates.
-              No judgment. No stigma. Just a compassionate ear when you need it most.
+              Psychology graduates from HEC-recognized universities under professional supervision.
             </motion.p>
 
             <motion.div className="hero__ctas" variants={fadeUp}>
@@ -306,23 +305,23 @@ const HomePage = () => {
             onMouseLeave={handleMouseLeave}
           >
             <div className="hero__illustration">
-              <div 
+              <div
                 className="hero__card hero__card--1 float-animation"
                 ref={el => cardsRef.current[0] = el}
               >
                 <FaShieldAlt className="hero__card-icon" />
                 <span>100% Private</span>
               </div>
-              <div 
-                className="hero__card hero__card--2 float-animation" 
+              <div
+                className="hero__card hero__card--2 float-animation"
                 ref={el => cardsRef.current[1] = el}
                 style={{ animationDelay: '1s' }}
               >
                 <FaUserMd className="hero__card-icon" />
                 <span>Expert Counselors</span>
               </div>
-              <div 
-                className="hero__card hero__card--3 float-animation" 
+              <div
+                className="hero__card hero__card--3 float-animation"
                 ref={el => cardsRef.current[2] = el}
                 style={{ animationDelay: '2s' }}
               >
