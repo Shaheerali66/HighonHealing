@@ -264,7 +264,8 @@ const HomePage = () => {
             </motion.h1>
 
             <motion.p className="hero__subtitle" variants={fadeUp}>
-              Psychology graduates from HEC-recognized universities under professional supervision.
+              Affordable, confidential mental health support from psychology graduates from HEC-recognized universities
+              under professional supervision. No judgment. No stigma. Just a compassionate ear when you need it most.
             </motion.p>
 
             <motion.div className="hero__ctas" variants={fadeUp}>
